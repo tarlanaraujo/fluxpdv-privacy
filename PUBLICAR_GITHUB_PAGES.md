@@ -41,8 +41,7 @@ https://SEU_USUARIO.github.io/fluxpdv-privacy/
 
 ---
 
-## Exemplo com usuário `tarsystem`
+## Usuário configurado: `tarlanaraujo`
 
-Se seu GitHub é `tarsystem`:
-- Remote: `https://github.com/tarsystem/fluxpdv-privacy.git`  
-- URL final: `https://tarsystem.github.io/fluxpdv-privacy/`
+- Remote: `https://github.com/tarlanaraujo/fluxpdv-privacy.git`  
+- URL final: `https://tarlanaraujo.github.io/fluxpdv-privacy/`
