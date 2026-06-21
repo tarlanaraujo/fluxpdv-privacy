@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade – Flux PDV</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+      background: #f5f7fa;
+      color: #1a1a2e;
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+      color: #fff;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+    header img { width: 72px; height: 72px; border-radius: 16px; margin-bottom: 1rem; }
+    header h1 { font-size: 1.8rem; font-weight: 700; }
+    header p  { font-size: 0.95rem; opacity: 0.8; margin-top: 0.4rem; }
+    main {
+      max-width: 820px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem 4rem;
+    }
+    section {
+      background: #fff;
+      border-radius: 12px;
+      padding: 2rem 2.25rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,.06);
+    }
+    h2 {
+      font-size: 1.1rem;
+      color: #0f3460;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    h2::before { content: attr(data-icon); font-size: 1.2rem; }
+    p, li { font-size: 0.95rem; color: #444; }
+    ul { padding-left: 1.4rem; margin-top: 0.5rem; }
+    li { margin-bottom: 0.35rem; }
+    .highlight {
+      background: #e8f4fd;
+      border-left: 4px solid #0f3460;
+      padding: 0.75rem 1rem;
+      border-radius: 0 8px 8px 0;
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #888;
+      padding: 2rem 1rem;
+    }
+    a { color: #0f3460; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Flux PDV</h1>
+  <p>Política de Privacidade</p>
+</header>
+
+<main>
+
+  <section>
+    <h2 data-icon="📋">Introdução</h2>
+    <p>
+      Esta Política de Privacidade descreve como o aplicativo <strong>Flux PDV</strong>,
+      desenvolvido por <strong>TarSystem</strong>, coleta, usa e protege as informações
+      dos usuários. Ao utilizar o aplicativo, você concorda com os termos descritos aqui.
+    </p>
+    <p style="margin-top:0.75rem">
+      <strong>Última atualização:</strong> 20 de junho de 2026
+    </p>
+  </section>
+
+  <section>
+    <h2 data-icon="📦">Dados Coletados</h2>
+    <p>O Flux PDV coleta apenas os dados estritamente necessários para o funcionamento do sistema de ponto de venda:</p>
+    <ul>
+      <li><strong>Dados de cadastro da loja</strong> – nome, código de loja e chave de pareamento inseridos pelo operador.</li>
+      <li><strong>Dados de vendas e produtos</strong> – registros de transações, itens vendidos e movimentações de caixa criados pelo próprio usuário.</li>
+      <li><strong>Identificador de dispositivo</strong> – ID anônimo gerado localmente para identificar o dispositivo dentro da rede da loja (sincronização LAN).</li>
+      <li><strong>Imagens de câmera</strong> – usadas exclusivamente para leitura de código de barras em tempo real; nenhuma imagem é salva ou transmitida.</li>
+    </ul>
+    <div class="highlight">
+      ℹ️ Nenhum dado pessoal de clientes finais é coletado automaticamente. Quaisquer dados de clientes inseridos no sistema pertencem e ficam sob controle exclusivo do operador da loja.
+    </div>
+  </section>
+
+  <section>
+    <h2 data-icon="🔒">Armazenamento e Segurança</h2>
+    <ul>
+      <li>Todos os dados são armazenados <strong>localmente no dispositivo</strong> usando banco de dados criptografado (Isar).</li>
+      <li>Credenciais de acesso (chave de loja, PIN) são armazenadas com <strong>flutter_secure_storage</strong>, que utiliza o Keystore do Android.</li>
+      <li>A sincronização com o servidor desktop da loja ocorre exclusivamente em <strong>rede local (LAN)</strong> via mDNS + HTTPS. Nenhum dado é enviado para servidores externos sem configuração explícita do operador.</li>
+      <li>Nenhum dado é compartilhado com terceiros, anunciantes ou serviços de rastreamento.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 data-icon="📷">Permissões do Dispositivo</h2>
+    <p>O aplicativo solicita as seguintes permissões, todas utilizadas exclusivamente para as funcionalidades descritas:</p>
+    <ul>
+      <li><strong>Câmera</strong> – leitura de códigos de barras de produtos.</li>
+      <li><strong>Microfone</strong> – funcionalidade opcional de busca por voz de produtos.</li>
+      <li><strong>Bluetooth</strong> – impressão em impressoras térmicas Bluetooth.</li>
+      <li><strong>Localização (até Android 12)</strong> – descoberta de impressoras e servidores da loja via Bluetooth/mDNS na rede local.</li>
+      <li><strong>Biometria</strong> – autenticação do operador (opcional).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 data-icon="👤">Direitos do Usuário</h2>
+    <p>Como usuário do Flux PDV, você tem o direito de:</p>
+    <ul>
+      <li>Acessar todos os dados armazenados no aplicativo a qualquer momento.</li>
+      <li>Excluir todos os dados locais desinstalando o aplicativo ou usando a função de redefinição nas configurações.</li>
+      <li>Solicitar esclarecimentos sobre o uso de dados pelo contato abaixo.</li>
+    </ul>
+    <div class="highlight">
+      ℹ️ O Flux PDV não possui conta de usuário online. Todos os dados ficam no dispositivo e na rede local da loja.
+    </div>
+  </section>
+
+  <section>
+    <h2 data-icon="👶">Crianças</h2>
+    <p>
+      O Flux PDV é um aplicativo destinado exclusivamente a operadores comerciais adultos.
+      Não é direcionado a crianças menores de 13 anos e não coleta dados de crianças intencionalmente.
+    </p>
+  </section>
+
+  <section>
+    <h2 data-icon="📝">Alterações nesta Política</h2>
+    <p>
+      Podemos atualizar esta política periodicamente. Quando houver alterações significativas,
+      notificaremos dentro do próprio aplicativo. O uso continuado do aplicativo após as
+      alterações implica concordância com a nova política.
+    </p>
+  </section>
+
+  <section>
+    <h2 data-icon="✉️">Contato</h2>
+    <p>Dúvidas sobre esta política ou sobre seus dados podem ser enviadas para:</p>
+    <ul>
+      <li><strong>Desenvolvedor:</strong> TarSystem</li>
+      <li><strong>E-mail:</strong> <a href="mailto:privacidade@tarsystem.com.br">privacidade@tarsystem.com.br</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 TarSystem &mdash; Flux PDV &mdash; Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
